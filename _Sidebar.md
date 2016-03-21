@@ -3,6 +3,10 @@
 - 开始使用
 - 常见问题
 - Annotation列表
+  - @ApiGroup
+  - @Query
+  - @ValueObject
+  - @EventListenerGroup
 - 自定义插件
 - 更新日记
-- Demo
+- Demo 
