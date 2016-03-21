@@ -3,7 +3,7 @@
 - 开始使用
 - 常见问题
 - Annotation列表
-  - @ApiGroup
+  - [@ApiGroup](https://github.com/smalldragoncai/apiannotations/wiki/Home)
   - @Query
   - @ValueObject
   - @EventListenerGroup
